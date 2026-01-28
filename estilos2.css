@@ -1,0 +1,90 @@
+body {
+    font-family: Arial;
+    margin:0;
+    background-color: aliceblue;
+    }
+    
+    header {
+        background:rgb(0, 0, 0);
+        color:white;
+        padding:20px;
+        text-align: center;
+    }
+    
+    
+    nav {
+        background-color: rgb(161, 133, 38);
+        padding: 10px;
+        text-align:center;
+        gap: 20px;
+    }
+    
+    nav a {
+        color: white;
+        margin: 10px 10px;
+        text-decoration: none;
+    }
+    
+    
+    nav a:hover {
+        text-decoration: underline;
+    
+    }
+    nav a:visited {
+        color: white;
+    }
+    section {
+        background: lightgray;
+        margin: 20px;
+        padding: 20px;
+    }
+.cajahover {
+    background:rgb(161, 133, 38);
+    padding: 20px;
+    text-align: center;
+}
+.cajahover:hover {
+    background: darkgray;
+}
+.bottonactive {
+    padding: 10px 20px;
+    background: steelblue;
+    color: white;
+    cursor: pointer;
+
+}
+.bottonactive:active {
+    transform: scale(0.95);
+    background: rgb(39, 207, 157);
+}
+input:focus {
+    outline: 2px solid steelblue;
+}
+.etiquetachecked {
+    cursor: pointer;
+}
+.etiquetachecked input:checked {
+    outline: 2px solid red;
+}
+.span-interactivo {
+    background: orange;
+    padding: 3px 6px;
+    cursor: pointer;
+    transition:background 0,3s;
+}
+ .span-interactivo:hover {
+    background: red;
+ }
+ audio {
+    margin: 10px;
+ }
+ video {
+    margin: 50px;
+ }
+ footer {
+    background: rgb(5, 10, 9);
+    color:white;
+    text-align: center;
+    padding: 15px;
+ }
+    
